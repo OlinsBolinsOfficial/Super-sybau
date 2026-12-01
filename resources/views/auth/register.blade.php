@@ -1,0 +1,1 @@
+<h1>Reģistrēties</h1>
